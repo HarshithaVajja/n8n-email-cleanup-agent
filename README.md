@@ -144,7 +144,7 @@ With limit 5, the If version handled 5 mails in one run (16.6 s). The cost staye
 
 1. In the practice Gmail, create three labels: `AI-Reviewed`, `AI-To-Delete`, `AI-Unsure`.
 2. Create a Google Sheet with these headers in row 1: `Time | From | Subject | Decision | Reason | Category | Source`.
-3. In n8n, import `workflows/email-cleanup-if-version.json`.
+3. In n8n, import `email-cleanup-if-version.json`.
 4. Connect your own Gmail, Gemini and Google Sheets credentials. Then open each Label node and pick your labels from the list, and pick your sheet in both Log nodes. The exported file has placeholders such as `YOUR_AI_REVIEWED_LABEL_ID` and `YOUR_GOOGLE_SHEET_ID` in those fields.
 5. Send yourself a few test mails from another account, then click **Execute**.
 6. Check the labels in Gmail and the rows in the sheet.
@@ -158,8 +158,9 @@ Keep the limit at 1 until the decisions look right to you. Only then think about
 ```
 workflows/
   email-cleanup-if-version.json     main version
-  email-cleanup-tool-version.json   AI-tool version, for comparison
-screenshots/                        workflow canvas and test runs
+email-cleanup-tool-version.json   AI-tool version, for comparison
+01-05 *.png                       workflow canvas and test runs
+README.md
 ```
 
 The exported workflows have credentials, Gmail label IDs and the sheet ID removed. Add your own after importing.
