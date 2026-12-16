@@ -142,7 +142,7 @@ With limit 5, the If version handled 5 mails in one run (16.6 s). The cost staye
 
 **You need:** an n8n account, a **practice** Gmail account (not your real inbox), a Gemini API key or n8n's AI credits, and a Google Sheet.
 
-1. In the practice Gmail, create three labels: `AI-Reviewed`, `AI-To-Delete`, `AI-Unsure`.
+1. In the practice Gmail, create two labels: `AI-Reviewed` and `AI-To-Delete`.
 2. Create a Google Sheet with these headers in row 1: `Time | From | Subject | Decision | Reason | Category | Source`.
 3. In n8n, import `email-cleanup-if-version.json`.
 4. Connect your own Gmail, Gemini and Google Sheets credentials. Then open each Label node and pick your labels from the list, and pick your sheet in both Log nodes. The exported file has placeholders such as `YOUR_AI_REVIEWED_LABEL_ID` and `YOUR_GOOGLE_SHEET_ID` in those fields.
