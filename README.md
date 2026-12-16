@@ -156,8 +156,7 @@ Keep the limit at 1 until the decisions look right to you. Only then think about
 ## Files
 
 ```
-workflows/
-  email-cleanup-if-version.json     main version
+email-cleanup-if-version.json     main version
 email-cleanup-tool-version.json   AI-tool version, for comparison
 01-05 *.png                       workflow canvas and test runs
 README.md
