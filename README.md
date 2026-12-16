@@ -106,17 +106,22 @@ With limit 5, the If version handled 5 mails in one run (16.6 s). The cost staye
 ## Screenshots
 
 **A promo mail goes to the AI and gets marked for deletion**
-![Delete path](screenshots/01-if-version-delete-path.png)
+
+![Delete path](https://raw.githubusercontent.com/HarshithaVajja/n8n-email-cleanup-agent/main/01-if-version-delete-path.png)
 
 **A bank alert is kept by the keyword rule; the AI is never called**
-![Rule path](screenshots/02-if-version-rule-path.png)
+
+![Rule path](https://raw.githubusercontent.com/HarshithaVajja/n8n-email-cleanup-agent/main/02-if-version-rule-path.png)
 
 **Limit 5: one run splits 5 mails, 2 to the rule and 3 to the AI**
-![Limit 5 run](screenshots/03-limit-5-run.png)
+
+![Limit 5 run](https://raw.githubusercontent.com/HarshithaVajja/n8n-email-cleanup-agent/main/03-limit-5-run.png)
 
 **Tool version: the AI calls the tool, then the next node fails until `.item` is changed to `.first()`**
-![Tool version error](screenshots/04-tool-version-error.png)
-![Tool version success](screenshots/05-tool-version-success.png)
+
+![Tool version error](https://raw.githubusercontent.com/HarshithaVajja/n8n-email-cleanup-agent/main/04-tool-version-error.png)
+
+![Tool version success](https://raw.githubusercontent.com/HarshithaVajja/n8n-email-cleanup-agent/main/05-tool-version-success.png)
 
 ---
 
